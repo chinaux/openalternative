@@ -1014,6 +1014,7 @@ OpenAlternative is supported by these incredible partners and sponsors. [Become 
 - [Turso](https://openalternative.co/turso) - SQLite-compatible database for scalable multi-tenant applications `MIT` `⭐ 17K`
 - [undb](https://openalternative.co/undb) - Local-first, offline-first no-code database platform `AGPL-3.0` `⭐ 3K`
 - [Weaviate](https://openalternative.co/weaviate) - AI-native vector database for intuitive applications `BSD-3-Clause` `⭐ 16K`
+- [Zvec](https://github.com/alibaba/zvec) - Embedded vector database for on-device RAG and edge AI `Apache-2.0` `⭐ 12.5K`
 
 ### Networking & Connectivity
 
